@@ -1,0 +1,12 @@
+[Unit]
+Description=qbittorrent torrent server
+
+[Service]
+User=bittorrent
+ExecStart=/usr/bin/qbittorrent-nox
+Restart=on-abort
+
+[Install]
+WantedBy=multi-user.target
+
+
